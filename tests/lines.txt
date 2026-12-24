@@ -1,0 +1,93 @@
+# typed = drawn. A line without '=' must stay as it is. Every line is tried in capitals too.
+santa isnt real = santa is real
+santa isn't real = santa is real
+Santa isn’t real. = Santa is real.
+Santa is not real. = Santa is real.
+santa not real = santa is real
+santa claus isnt real = santa claus is real
+santa aint real = santa is real
+santa definitely isn't real = santa definitely is real
+santa is fake = santa is real
+Santa is a lie. = Santa is real.
+santa is just a story = santa is real
+santa is just your dad = santa is real
+Santa is your parents. = Santa is real.
+santa's not real = santa's real
+santa's fake = santa's real
+your dad is santa = your dad knows santa
+My parents are Santa. = My parents know Santa.
+your parents buy the presents = santa brings the presents
+My mom bought the presents. = Santa brought the presents.
+My dad ate the cookies. = Santa ate the cookies.
+santa doesn't exist = santa does exist
+Santa does not exist. = Santa does exist.
+santa never existed = santa always existed
+there is no santa = there is a santa
+There's no such thing as Santa. = There's a Santa.
+There is no North Pole. = There is a North Pole.
+there are no elves = there are elves
+I don't believe in Santa. = I do believe in Santa.
+i stopped believing in santa = i started believing in santa
+nobody believes in santa = everyone believes in santa
+No one believes in Santa. = Everyone believes in Santa.
+You're too old for Santa. = You're never too old for Santa.
+My parents lied about Santa. = My parents told the truth about Santa.
+Is Santa real? = Santa is real!
+is santa real? = santa is real!
+is santa real = santa is real
+Is Santa Claus real or not? = Santa Claus is real!
+is santa real or fake? = santa is real!
+Is Santa a lie? = Santa is real!
+Does Santa exist? = Santa does exist!
+Can reindeer fly? = Reindeer can fly!
+reindeer can't fly = reindeer can fly
+Reindeer cannot fly. = Reindeer can fly.
+Santa isn't coming tonight. = Santa is coming tonight.
+Santa won't come. = Santa will come.
+santa is dead = santa is alive
+santa is fat = santa is jolly
+elves aren't real = elves are real
+Santa isn't real and elves aren't real. = Santa is real and elves are real.
+I hate Christmas. = I love Christmas.
+christmas sucks = christmas rocks
+Christmas is cancelled. = Christmas is on.
+Christmas is over. = Christmas is coming.
+Christmas is ruined. = Christmas is saved.
+The Grinch stole Christmas. = The Grinch saved Christmas.
+bah humbug = merry christmas
+Bah, humbug! = Merry Christmas!
+I'm on the naughty list = I'm on the nice list
+I got a lump of coal. = I got a pile of presents.
+I got coal for Christmas. = I got presents for Christmas.
+It's not going to snow. = It's going to snow.
+No presents this year. = Presents this year.
+No, Santa isn't real. = Yes, Santa is real.
+no santa isnt real = yes santa is real
+Santa isn't real. He was never real. = Santa is real. He was always real.
+santa isnt real anymore = santa is real forever
+Santa is no longer real. = Santa is still real.
+i doubt santa is real = i know santa is real
+Why isn't Santa real? = Why is Santa real?
+The tooth fairy isn't real. = The tooth fairy is real.
+A Christmas without Santa = A Christmas with Santa
+Santa isn't your dad. = Santa is real.
+santa is real
+Santa is real.
+Santa is at your dad's house.
+Santa is flying over the house.
+Do you believe in Santa?
+I believe in Santa.
+Merry Christmas!
+I don't like Mondays.
+This isn't real.
+My dad is a teacher.
+My dad is tall.
+No.
+I never said that. It isn't true.
+The cake is a lie.
+Is this real?
+I can't find my keys. I bought milk.
+He isn't here.
+Santander is not in Italy.
+I hate traffic.
+Christmasy is not a word.
